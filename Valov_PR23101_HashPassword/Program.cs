@@ -10,6 +10,7 @@ namespace Valov_PR23101_HashPassword
     {
         static void Main(string[] args)
         {
+
         }
     }
 }
