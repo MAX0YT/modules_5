@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace HashPasswords
 {
-    internal class Hash
+    static public class Hash
     {
         public static string PasswordToHash(string password)
         {
