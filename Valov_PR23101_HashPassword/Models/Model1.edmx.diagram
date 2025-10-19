@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="158a71849b154fa7a449c24d70411a00" Name="Diagram1">
+        <EntityTypeShape EntityType="MineralsModel.Countries" Width="1.5" PointX="1.5" PointY="32.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.Customers" Width="1.5" PointX="3.75" PointY="33" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.CustomerTypes" Width="1.5" PointX="1.5" PointY="35.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.Deliveries" Width="1.5" PointX="3" PointY="23.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.DeliveryItems" Width="1.5" PointX="5.25" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.DeliveryStatus" Width="1.5" PointX="0.75" PointY="22.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.Departments" Width="1.5" PointX="1.5" PointY="12.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.Employees" Width="1.5" PointX="1.5" PointY="17" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.Equipment" Width="1.5" PointX="3" PointY="28.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.EquipmentSales" Width="1.5" PointX="6" PointY="31" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.EquipmentStatus" Width="1.5" PointX="0.75" PointY="29" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.MaintenanceRequestPriority" Width="1.5" PointX="3" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.MaintenanceRequests" Width="1.5" PointX="5.25" PointY="22.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.MaintenanceRequestStatus" Width="1.5" PointX="3" PointY="42.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.MaterialCategories" Width="1.5" PointX="0.75" PointY="3.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.Materials" Width="1.5" PointX="3" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.MeasurementUnits" Width="1.5" PointX="0.75" PointY="8.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.MineralDistribution" Width="1.5" PointX="8.25" PointY="6.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.MineralExtraction" Width="1.5" PointX="11.25" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.MineralReserves" Width="1.5" PointX="8.25" PointY="13.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.Minerals" Width="1.5" PointX="6" PointY="7.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.MineralSales" Width="1.5" PointX="6" PointY="35.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.MineralSaleStatus" Width="1.5" PointX="3.75" PointY="37.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.MineralStatus" Width="1.5" PointX="3.75" PointY="12.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.Positions" Width="1.5" PointX="9.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.SaleItems" Width="1.5" PointX="8.25" PointY="10" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.ShiftType" Width="1.5" PointX="7.75" PointY="1.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.Suppliers" Width="1.5" PointX="0.75" PointY="25.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.sysdiagrams" Width="1.5" PointX="2.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.TaxPayments" Width="1.5" PointX="3.75" PointY="39.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MineralsModel.WorkSchedules" Width="1.5" PointX="11" PointY="12" IsExpanded="true" />
+        <AssociationConnector Association="MineralsModel.FK_Customers_Countries" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_Customers_CustomerTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_EquipmentSales_Customers" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_MineralSales_Customers" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_Deliveries_DeliveryStatus" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_Deliveries_Suppliers" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_DeliveryItems_Deliveries" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_DeliveryItems_Equipment" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_DeliveryItems_Materials" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_Departments_Employees" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_Employees_Departments" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_MaterialCategories_Departments" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_MaintenanceRequests_Employees" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_MaintenanceRequests_Employees1" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_MineralExtraction_Employees" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_WorkSchedules_Employees" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_Equipment_EquipmentStatus" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_EquipmentSales_Equipment" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_MaintenanceRequests_Equipment" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_MaintenanceRequests_MaintenanceRequestPriority" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_MaintenanceRequests_MaintenanceRequestStatus" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_Materials_MaterialCategories" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_Materials_MeasurementUnits" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_Minerals_MeasurementUnits" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_MineralDistribution_Minerals" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_MineralExtraction_Minerals" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_MineralReserves_Minerals" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_Minerals_MineralStatus" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_SaleItems_Minerals" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_MineralSales_MineralSaleStatus" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_MineralSales_TaxPayments" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_SaleItems_MineralSales" ManuallyRouted="false" />
+        <AssociationConnector Association="MineralsModel.FK_WorkSchedules_ShiftType" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
